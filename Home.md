@@ -39,7 +39,7 @@ expect cooldown=2 pending=1 error=cooldown
 — from [`Examples/TinyApp/scenarios/save-cooldown.appctl`](https://github.com/olbartek/agentctl-ios/blob/main/Examples/TinyApp/scenarios/save-cooldown.appctl), run
 by `tinyctl test` and by this package's own test suite.
 
-The current version is **0.11.0**, released on 2026-10-31 ([what changed](Releases)).
+The current version is **0.12.0**, released on 2026-10-31 ([what changed](Releases)).
 
 ## Pages
 

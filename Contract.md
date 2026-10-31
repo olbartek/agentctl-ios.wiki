@@ -2,7 +2,7 @@
 
 The CONTRACT.md version this library implements, and what the contract covers.
 
-0.11.0 implements **CONTRACT.md version 4**: [CONTRACT.md at 0.11.0](https://github.com/olbartek/agentctl-ios/blob/0.11.0/CONTRACT.md), [on main](https://github.com/olbartek/agentctl-ios/blob/main/CONTRACT.md).
+0.12.0 implements **CONTRACT.md version 5**: [CONTRACT.md at 0.12.0](https://github.com/olbartek/agentctl-ios/blob/0.12.0/CONTRACT.md), [on main](https://github.com/olbartek/agentctl-ios/blob/main/CONTRACT.md).
 
 [`CONTRACT.md`](https://github.com/olbartek/agentctl-ios/blob/main/CONTRACT.md) specifies the engine independently of Swift: the script language and its quoting,
 command resolution, the runtime commands, the exact step output format, `expect` semantics and failure text, the exit
