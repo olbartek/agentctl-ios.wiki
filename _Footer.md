@@ -1,0 +1,1 @@
+Generated from [olbartek/agentctl-ios@5c88dd3](https://github.com/olbartek/agentctl-ios/commit/5c88dd3a4245dbbbc0b133c9f83ccbf6939657cc) by `scripts/wiki-sync`. Do not edit here: change the repository and run it again. The sibling library's wiki: [agentctl-android](https://github.com/olbartek/agentctl-android/wiki).
